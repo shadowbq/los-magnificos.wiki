@@ -1,5 +1,12 @@
 Example Install of RVM 
 
+```
+WARNING: Please be aware that you just installed a ruby that is no longer maintained (2014-02-23), for a list of maintained rubies visit:`
+
+    `http://bugs.ruby-lang.org/projects/ruby/wiki/ReleaseEngineering
+````
+
+Please consider upgrading to ruby-2.2.0 which will have all of the latest security patches.
 ```shell
 [shadowbq@](~/)$ rvm install ruby-1.9.3-p0
 Searching for binary rubies, this might take some time.
